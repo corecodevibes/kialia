@@ -1,6 +1,6 @@
 # ZEHN MINUTEN · Produktionsunterlagen
 
-Fassung 1 · Stand 04.12.2026 · gehört zu `01_KONZEPT_UND_DREHBUCH.md`
+Fassung 2 (17 Minuten) · Stand 04.12.2026 · gehört zu `01_KONZEPT_UND_DREHBUCH.md`
 
 Inhalt: 3. Interview-Drehplan · 4. Storyboard · 5. Schnittplan · 6. Material-Checkliste · 7. Drei Finalvarianten · 8. So schickst du mir Material
 
@@ -40,18 +40,21 @@ Inhalt: 3. Interview-Drehplan · 4. Storyboard · 5. Schnittplan · 6. Material-
 
 Reihenfolge so gewählt, dass du dich warm redest und das Finale nicht müde drehst.
 
-| Block | Inhalt (Drehbuch)                           | Einstellung           | Blick            | Dauer im Film | Drehzeit       |
-| ----- | ------------------------------------------- | --------------------- | ---------------- | ------------- | -------------- |
-| **1** | Kapitel 1: Bier, Löffel, Joghurt            | Medium                | neben Kamera     | ca. 50 s      | 20 min         |
-| **2** | Kapitel 2: zehn Minuten, Mama, Lilu, Schule | Medium + Close        | neben Kamera     | ca. 45 s      | 20 min         |
-| **3** | Kapitel 3: London, Wohnheim, Löhrystraße    | Medium                | neben Kamera     | ca. 35 s      | 15 min         |
-| **0** | Szene 1: „Läuft die schon?“                 | Weit (B-Kam) + Medium | neben Kamera     | ca. 20 s      | 15 min         |
-| **5** | Kapitel 5: Fernbeziehung, 2020, Sonntage    | Medium + Close        | neben Kamera     | ca. 35 s      | 15 min         |
-| **6** | Kapitel 6–7: 2023, Kater-Ansage, Verlobung  | Close                 | neben Kamera     | ca. 35 s      | 15 min         |
-| **4** | Kapitel 4: 2016                             | Close                 | neben Kamera     | ca. 25 s      | 15 min         |
-| **F** | Finale                                      | Close + N05 weit      | **in die Linse** | ca. 75 s      | eigener Termin |
+| Block | Inhalt (Drehbuch)                                            | Einstellung           | Blick            | Dauer im Film | Drehzeit       |
+| ----- | ------------------------------------------------------------ | --------------------- | ---------------- | ------------- | -------------- |
+| **1** | Kap. I: Bier, Löffel, Joghurt                                | Medium                | neben Kamera     | ca. 50 s      | 20 min         |
+| **2** | Kap. II + IV: zehn Minuten, Lilu, Familie, Schule, Metzingen | Medium + Close        | neben Kamera     | ca. 70 s      | 25 min         |
+| **E** | Kap. III: Die Ermittlungen (Fastnacht, Pandora)              | Medium + Close        | neben Kamera     | ca. 75 s      | 25 min         |
+| **3** | Kap. V: London, Wohnheim, Löhrystraße                        | Medium                | neben Kamera     | ca. 35 s      | 15 min         |
+| **0** | Szene 1: „Läuft die schon?“                                  | Weit (B-Kam) + Medium | neben Kamera     | ca. 20 s      | 15 min         |
+| **5** | Kap. VII: Fernbeziehung, 2020, Sonntage                      | Medium + Close        | neben Kamera     | ca. 35 s      | 15 min         |
+| **6** | Kap. VIII–IX: 2023, Kater, Verlobung                         | Close                 | neben Kamera     | ca. 35 s      | 15 min         |
+| **4** | Kap. VI: 2016                                                | Close                 | neben Kamera     | ca. 25 s      | 15 min         |
+| **F** | Finale                                                       | Close + N05 weit      | **in die Linse** | ca. 85 s      | eigener Termin |
 
-**Warum Block 0 erst an vierter Stelle:** „Läuft die schon?“ wirkt nur spontan, wenn du
+**Reihenfolge am Drehtag:** 1 · 2 · E · 3 · 0 · 5 · 6 · 4. **Block E** direkt nach Block 2, weil du dann im trockenen Erzählton drin bist.
+
+**Warum Block 0 erst spät:** „Läuft die schon?“ wirkt nur spontan, wenn du
 schon locker bist. **Block 4 (2016) am Ende des ersten Drehtags**, wenn du ruhig bist.
 **Das Finale an einem eigenen Abend**, allein, Handy aus, ohne Zeitdruck. Mindestens fünf
 Durchgänge. Nimm den, bei dem du selbst etwas spürst, nicht den „saubersten“.
@@ -70,9 +73,16 @@ weiss.“ · weitgehend abgewöhnt · Pause · „Weitgehend.“
 
 **Block 2, Zehn Minuten:** manchmal wirklich zehn Minuten · extra gekommen · verstecken ·
 Mama durfte nicht wissen · über zwei Jahre ein Geheimnis · (Close) · im Regen · sie ist
-trotzdem jedes Mal gekommen · hätte merken können, dass es was Ernstes ist · (Medium) ·
-Mama erfährt es auf Umwegen · „lassen wir so stehen“ · Stadtgarten · mit Lilu · Schule hat
-gelitten · Pause · gelegentlich
+trotzdem jedes Mal gekommen · hätte merken können, dass es was Ernstes ist · (Medium, Kap. IV) ·
+Fahrrad zu ihren Eltern · gegessen, geredet, Nachmittage · Schule hat
+gelitten · Pause · gelegentlich · Metzingen, shoppen · Pause · „Hauptsächlich shoppen.“
+
+**Block E, Die Ermittlungen:** Lage damals: Eltern wussten nichts · Pause · gar nichts ·
+Fastnacht 2011, bei Stas, Ananta auch da · irgendwann aus dem ersten Stock gesprungen ·
+Pause · „Erster Stock.“ · [deine Geschichte, 2–4 Sätze] · (neu ansetzen) · Armband
+geschenkt, Pandora · schöne, diskrete Geste · Pause · „Dachte ich.“ · Mama hat's
+rausgefunden · Pause · über die Frau von Pandora · Zwei Jahre Geheimhaltung · Pause · und
+dann: ein Armband · Stadtgarten, mit Lilu
 
 **Block 3, Erwachsen werden:** London 2013 · Fussballspiel · Stadion, Stimmung, Gesänge
 (begeistert!) · (Schnitt) · Tee sehr genossen · Pause · in London, generell · trotzdem mit zu
@@ -99,21 +109,42 @@ laut lesen, dann frei sprechen. Den letzten Satz wörtlich.
 
 ### Zusätzliche Drehs (B-Roll, alles in einer Stunde machbar)
 
-| ID  | Was                                                                                                                                                     | Wofür                |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
-| N01 | Kleiner Löffel auf schwarzem Stoff, Kantenlicht, langsamer Push-in                                                                                      | Löffel-Gag           |
-| N02 | Teetasse, Dampf, Löffel rührt, Nahaufnahme, „Kling“ separat aufnehmen                                                                                   | London-Gag           |
-| N03 | Du, Küche, Joghurt, legst kleinen Löffel zurück in die Schublade                                                                                        | Löffel-Callback      |
-| N04 | Kater auf deinem Interviewstuhl, identisches Licht und Bild                                                                                             | Kater-Gag            |
-| N05 | Weite Einstellung des ganzen Sets von der Seite, du im Stuhl                                                                                            | Finale               |
-| N06 | Orte heute (nur wenn ihr ohnehin in Konstanz seid): Dingelsdorf, Stadtgarten, Mathe-Schule, Löhrystraße, Schwesternwohnheim. Abends, ruhig, 10 s je Ort | Gegenwart vs. Archiv |
-| N07 | Raumton, 30 s je Drehort                                                                                                                                | Tonschnitt           |
-| N08 | Eine Mülltonne in der Dämmerung, langsamer Push-in                                                                                                      | Kapitel 1            |
-| N09 | Hände, Zugfenster, Strasse im Regen, Detailaufnahmen                                                                                                    | Prolog, Kap. 2       |
+| ID    | Was                                                                                                                                                     | Wofür                |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
+| N01   | Kleiner Löffel auf schwarzem Stoff, Kantenlicht, langsamer Push-in                                                                                      | Löffel-Gag           |
+| N02   | Teetasse, Dampf, Löffel rührt, Nahaufnahme, „Kling“ separat aufnehmen                                                                                   | London-Gag           |
+| N03   | Du, Küche, Joghurt, legst kleinen Löffel zurück in die Schublade                                                                                        | Löffel-Callback      |
+| N04   | Kater auf deinem Interviewstuhl, identisches Licht und Bild                                                                                             | Kater-Gag            |
+| N05   | Weite Einstellung des ganzen Sets von der Seite, du im Stuhl                                                                                            | Finale               |
+| N06   | Orte heute (nur wenn ihr ohnehin in Konstanz seid): Dingelsdorf, Stadtgarten, Mathe-Schule, Löhrystraße, Schwesternwohnheim. Abends, ruhig, 10 s je Ort | Gegenwart vs. Archiv |
+| N07   | Raumton, 30 s je Drehort                                                                                                                                | Tonschnitt           |
+| N08   | Eine Mülltonne in der Dämmerung, langsamer Push-in                                                                                                      | Kap. I               |
+| N09   | Hände, Zugfenster, Strasse im Regen, Detailaufnahmen                                                                                                    | Prolog, Kap. II      |
+| N10   | Die Kiste aus dem Keller: deine Hände öffnen sie, blättern durch Abzüge. Kann jedes Kapitel mit Archivfotos einleiten                                   | Übergänge            |
+| N11   | Offenes Fenster im ersten Stock bei Nacht, von unten, Vorhang weht („Nachgestellte Szene“)                                                              | Kap. III             |
+| N12   | Das Pandora-Armband auf schwarzem Samt, wie der Löffel (N01)                                                                                            | Kap. III             |
+| Z1/Z2 | Zeugenaussagen Stas / Ananta per Handy, 20–30 s, ruhiger Hintergrund, Blick neben die Kamera                                                            | Kap. III             |
 
 ---
 
 ## 4. Storyboard (vorläufig, vor Sichtung)
+
+> **Stand Fassung 2:** Die Timecodes unten stammen noch aus der 10-Minuten-Fassung und
+> werden nach der Sichtung deines Materials für 17 Minuten neu gesetzt. Neue Einstellungen
+> für Kapitel III und IV stehen direkt darunter. Die Reihenfolge stimmt bereits.
+>
+> | Kap. | Bild                                                       | Material   | Ton                       |
+> | ---- | ---------------------------------------------------------- | ---------- | ------------------------- |
+> | III  | Kapitelkarte „III · Die Ermittlungen“                      | Grafik     | Krimi-Puls (Thema E)      |
+> | III  | Interview „Eltern wussten nichts. Gar nichts.“             | A-Kam      | O-Ton                     |
+> | III  | Fastnacht 2011, Bauchbinden Stas / Ananta                  | M31        | VO + Thema E              |
+> | III  | „Erster Stock.“ → Fenster bei Nacht, „NACHGESTELLTE SZENE“ | A-Kam, N11 | Stille, Wind              |
+> | III  | Zeugenaussage Stas / Ananta                                | Z1/Z2      | O-Ton                     |
+> | III  | Interview Pandora → Armband auf Samt, „Beweisstück A.“     | A-Kam, N12 | Sound-Hit                 |
+> | III  | „Der Fall gilt seit November 2011 als aufgeklärt.“         | Grafik     | Sound-Hit, Tipp-Geräusche |
+> | III  | Stadtgarten, Lilu, Bauchbinde „Anwesend“                   | M05, M06   | Thema C                   |
+> | IV   | Familie, Fahrrad, Berge, Schule                            | M07, M08   | Thema C + VO              |
+> | IV   | Metzingen, „Hauptsächlich shoppen.“ → Schwarz              | M33, A-Kam | Musik bricht ab           |
 
 Spalte **Material**: M = Archiv (siehe Abschnitt 6), N = neu drehen, CS = Clip-Slot für
 lustige Videos. Sobald ich dein Material gesehen habe, ersetze ich die IDs durch
@@ -156,7 +187,7 @@ konkrete Dateien.
 | 33  | 7:37  | Schwarz 2 s, „Und dann haben wir uns verlobt.“             | A-Kam          | 3 s halten                         | Stille                         |
 | 34  | 7:50  | Verlobungsfotos                                            | M24            | sehr langsam, bestes Bild 6 s      | Thema A volles Arrangement     |
 | 35  | 8:10  | Namibia, Peru                                              | M25, M26       | Tempo                              | Thema D + VO                   |
-| 36  | 8:30  | 17 Jahre in 8 Sekunden                                     | M27            | Augen ausgerichtet, 0,5 s je Bild  | Thema D Höhepunkt, dann Stille |
+| 36  | 8:30  | 17 Jahre in 17 Sekunden                                    | M27            | Augen ausgerichtet, ~1 s je Bild   | Thema D Höhepunkt, dann Stille |
 | 37  | 8:45  | Finale Close, Blick wandert in die Linse                   | A-Kam          | minimale Schnitte                  | Stille → Klavier               |
 | 38  | 8:55  | Weites Set, niemand neben der Kamera                       | N05            | ein Schnitt                        | Klavier                        |
 | 39  | 9:40  | Timer erscheint wieder                                     | Grafik         | –                                  | Klavier                        |
@@ -168,17 +199,18 @@ konkrete Dateien.
 
 ## 5. Schnittplan
 
-### Musik: vier Themen statt zwanzig Songs
+### Musik: fünf Themen statt zwanzig Songs
 
-Eine echte Doku hat einen Score, keine Playlist. Wähle vier Stücke (oder ein Album eines
+Eine echte Doku hat einen Score, keine Playlist. Wähle vier bis fünf Stücke (oder ein Album eines
 Komponisten) und verwende sie immer wieder, in unterschiedlichen Längen.
 
-| Thema           | Charakter                                     | Einsatz                                           | Referenz-Richtung                  |
-| --------------- | --------------------------------------------- | ------------------------------------------------- | ---------------------------------- |
-| **A „Zeit“**    | Solo-Klavier, warm, einfache Melodie          | Prolog, 10 Minuten, 2020, 2023, Verlobung, Finale | Ólafur Arnalds, Nils Frahm (ruhig) |
-| **B „Distanz“** | pulsierend, Streicher oder Synth, in Bewegung | 2017–2022                                         | moderne Neo-Klassik mit Puls       |
-| **C „Leicht“**  | verspielt, Pizzicato, Gitarre                 | Lilu, Familie, Freunde Innsbruck                  | Indie-Doku-Score                   |
-| **D „Weite“**   | gross, offen, orchestral oder ambient         | Galápagos, Namibia, Peru, 17-Jahre-Montage        | Reise-Doku-Score                   |
+| Thema              | Charakter                                     | Einsatz                                           | Referenz-Richtung                  |
+| ------------------ | --------------------------------------------- | ------------------------------------------------- | ---------------------------------- |
+| **A „Zeit“**       | Solo-Klavier, warm, einfache Melodie          | Prolog, 10 Minuten, 2020, 2023, Verlobung, Finale | Ólafur Arnalds, Nils Frahm (ruhig) |
+| **B „Distanz“**    | pulsierend, Streicher oder Synth, in Bewegung | 2017–2022                                         | moderne Neo-Klassik mit Puls       |
+| **C „Leicht“**     | verspielt, Pizzicato, Gitarre                 | Lilu, Familie, Freunde Innsbruck                  | Indie-Doku-Score                   |
+| **D „Weite“**      | gross, offen, orchestral oder ambient         | Galápagos, Namibia, Peru, 17-Jahre-Montage        | Reise-Doku-Score                   |
+| **E „Ermittlung“** | tiefer Puls, gezupfter Kontrabass, viel Raum  | nur Kapitel III (Fastnacht, Pandora)              | True-Crime-Doku-Score, leise       |
 
 Für eine private Vorführung kannst du jede Musik nehmen. Wenn du den Film später teilen
 willst, findest du sehr gute lizenzierte Musik in Libraries wie Artlist, Musicbed oder
@@ -208,9 +240,9 @@ zwei Sekunden vor „Und dann haben wir uns verlobt“. Stille ist dein stärkst
 ### Sounddesign (macht den „Netflix-Effekt“ aus)
 
 - Raumton unter jedem Interviewschnitt, damit es nie „klackt“.
-- Regen und Wind unter Kapitel 2, Stadionatmosphäre unter London, Zug- und Strassengeräusche
+- Regen und Wind unter Kapitel II, Stadionatmosphäre unter London, Zug- und Strassengeräusche
   unter der Pendel-Montage, Meer unter Kreta. Alles sehr leise.
-- Der True-Crime-Sound-Hit kommt genau zweimal: Bier am Anfang, Bier am Ende.
+- Der True-Crime-Sound-Hit kommt genau viermal: Bier (Kap. I), Beweisstück A, „Fall aufgeklärt“ (Kap. III), Bier am Ende.
 - Das „Kling“ des Teelöffels: separat und sauber aufnehmen.
 
 ### Bild und Typografie
@@ -248,7 +280,7 @@ kommt, wenn du ins Bild läufst.
 | -------------- | ----------------------------------------------------------------------------- |
 | sofort         | Material sammeln (Abschnitt 6), mir in Paketen schicken                       |
 | nach Sichtung  | Ich passe Drehbuch, Clip-Slots und Storyboard an                              |
-| Drehtag 1      | Blöcke 1, 2, 3, 0, 5, 6, 4 + B-Roll N01–N04, N07–N09                          |
+| Drehtag 1      | Blöcke 1, 2, E, 3, 0, 5, 6, 4 + B-Roll N01–N04, N07–N12                       |
 | Drehtag 2      | Finale + N05, allein, abends                                                  |
 | danach         | Voice-over in einem kleinen Raum mit viel Stoff aufnehmen (Kleiderschrank!)   |
 | Rohschnitt     | erst Interview allein schneiden, bis es ohne Bilder funktioniert, dann Archiv |
@@ -277,6 +309,11 @@ selbst verwackelte.
 | M07 | Bei ihrer Familie: Essen, Nachmittage, dein Fahrrad                                    | ★★   |
 | M08 | Bergreisen mit den Eltern                                                              | ★★   |
 | M30 | Alte Nachrichten, Screenshots, Fotos vom Handy damals, falls noch irgendwo gespeichert | ★    |
+| M31 | **Fastnacht 2011 bei Stas:** Kostüme, Wohnung, Stas, Ananta, alles                     | ★★★  |
+| M32 | **Das Pandora-Armband** (für N12, heimlich ausleihen) und ggf. Kaufbeleg/Verpackung    | ★★   |
+| M34 | **Die Kiste aus dem Keller** selbst (für N10)                                          | ★★   |
+
+| M33 | **Metzingen:** Fotos, Tüten, ihr beide (Jahr?) | ★★ |
 
 ### 2013–2015 · Erwachsen werden
 
@@ -334,7 +371,7 @@ selbst verwackelte.
 
 ## 7. Drei Finalvarianten
 
-Alle drei setzen bei 8:45 an, nach der „17 Jahre in 8 Sekunden“-Montage. Alle drei mit
+Alle drei setzen bei 15:15 an, nach der „17 Jahre in 17 Sekunden“-Montage. Alle drei mit
 Blick direkt in die Linse. Länge jeweils 60–90 Sekunden.
 
 ### Variante 1: Natürlich und liebevoll · „Zu Hause“
@@ -343,7 +380,8 @@ Steht vollständig im Drehbuch. **Meine Empfehlung**, weil der letzte Satz drei 
 gleichzeitig einlöst: den Titel, das Leitmotiv „Zuhause“ und die echte Situation, in der
 Annalina den Film gerade sieht.
 
-> Letzter Satz: **„Du bist schon zu Hause.“**
+> Kernzeilen: **„Damals hatten wir zehn Minuten. Für diesen Film hab ich mir siebzehn
+> genommen. Eine für jedes Jahr. … Du bist schon zu Hause.“**
 
 ### Variante 2: Humorvoll mit emotionaler Wendung · „Das Bier“
 
@@ -356,7 +394,7 @@ auszusprechen.
 >
 > `[PAUSE]`
 >
-> Ich hab jetzt zehn Minuten über Bier, Löffel und Tee geredet.
+> Ich hab jetzt eine Viertelstunde über Bier, Löffel, Armbänder und Tee geredet.
 > Das war, glaub ich, die einfachere Hälfte.
 >
 > `[PAUSE]` _(das Lächeln verschwindet langsam)_
@@ -446,6 +484,16 @@ Dann endet der Film trotzdem mit „Du bist schon zu Hause“.
 
 ## 8. So schickst du mir Material
 
+- **Abzüge aus dem Keller digitalisieren** (gilt für alle Papierfotos):
+  - Am besten mit einem Flachbettscanner, 600 dpi. Ohne Scanner: App **Google PhotoScan**
+    (entfernt Spiegelungen) oder Handy-Kamera.
+  - Mit dem Handy: Tageslicht am Fenster, **kein Blitz**, Handy exakt parallel zum Foto,
+    so nah, dass das Foto das Bild füllt. Glänzende Abzüge leicht schräg zum Fenster legen,
+    bis keine Spiegelung mehr zu sehen ist.
+  - **Rückseiten mitfotografieren**, wenn etwas draufsteht (Datum, Notizen). Das hilft mir
+    beim Einordnen und ist manchmal selbst ein schönes Insert.
+  - Bevor du alles einscannst: Filme 20 Sekunden lang, wie du die Kiste öffnest und durch die
+    Fotos blätterst (N10). Das ist echt und ein guter Übergang im Film.
 - **Fotos:** direkt hier in den Chat, gern in Paketen pro Lebensphase. Ich sehe mir jedes
   Bild an und ordne es ein.
 - **Videos:** Ich kann aus Videodateien Einzelbilder ziehen und mir den Ablauf ansehen,

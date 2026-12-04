@@ -2,7 +2,7 @@
 
 ### Eine Geschichte seit 2009
 
-Arbeitstitel: _Unsere Geschichte_ · Fassung 1 (vor Sichtung des Archivmaterials) · Stand 04.12.2026
+Arbeitstitel: _Unsere Geschichte_ · **Fassung 2: 17 Minuten** (vor Sichtung des Archivmaterials) · Stand 04.12.2026
 
 > **Lesehilfe.** `[ECKIGE KLAMMERN IN GROSSBUCHSTABEN]` sind Stellen, die nur du füllen kannst
 > (Namen, echte Erinnerungen). `⚠ prüfen` heisst: Ich habe eine kleine Annahme getroffen,
@@ -18,11 +18,39 @@ Arbeitstitel: _Unsere Geschichte_ · Fassung 1 (vor Sichtung des Archivmaterials
 
 Untertitel: _Eine Geschichte seit 2009_
 
-**Warum dieser Titel:** Er verrät nichts. Annalina sitzt vor dem Fernseher und weiss nicht,
-was „zehn Minuten“ bedeuten soll. Bei 2:00 versteht sie es (die Treffen nach der
-Mathe-Schule). Bei 9:40 versteht sie, dass der ganze Film genau so lang ist. Und mit dem
-letzten Satz bekommt der Titel eine dritte Bedeutung. Ein Titel, der dreimal aufgeht, ist
-das, was eine gute Doku von einer Diashow unterscheidet.
+**Warum dieser Titel, gerade bei 17 Minuten:** Er verrät nichts. Annalina sitzt vor dem
+Fernseher und weiss nicht, was „zehn Minuten“ bedeuten soll. Bei 2:30 versteht sie es (die
+Treffen nach der Mathe-Schule). Im Finale löst sich auf, warum der Film trotzdem 17 Minuten
+dauert: _„Damals hatten wir zehn Minuten. Für diesen Film hab ich mir siebzehn genommen.
+Eine für jedes Jahr.“_ Der Titel stellt die Frage, die Laufzeit beantwortet sie.
+
+### Länge: 17 Minuten, eine für jedes Jahr
+
+Entschieden in Fassung 2. **Bedingung, an der wir festhalten:** 17 Minuten sind die
+Obergrenze, kein Soll. Wir verteilen **nicht** stur eine Minute pro Jahr: 2009–2011 hat
+drei Geschichten und bekommt fast sechs Minuten, 2016 bekommt 45 Sekunden. Wenn der
+Rohschnitt bei 15 Minuten gut ist, strecken wir nicht. Dann heisst die Finalzeile _„Für
+diesen Film hab ich mir ein bisschen mehr Zeit genommen.“_ Die neuen Geschichten
+(Fastnacht, Pandora, Metzingen) tragen die zusätzliche Länge. Wenn ein Kapitel durchhängt,
+wird gekürzt, nicht gefüllt.
+
+Bei 17 Minuten braucht die Zuschauerin Orientierung. Deshalb gibt es **Kapitelkarten**
+(römische Ziffer + Titel, 2 Sekunden, weiss auf schwarz), wie in einer Doku-Serie:
+
+| Nr.  | Kapitel                 | Jahre     | Zeit        |
+| ---- | ----------------------- | --------- | ----------- |
+| I    | Das Bier                | 2009      | 0:45–2:15   |
+| II   | Zehn Minuten            | 2009–2011 | 2:15–3:30   |
+| III  | Die Ermittlungen        | 2011      | 3:30–5:45   |
+| IV   | Offiziell               | 2011–2013 | 5:45–7:00   |
+| V    | Erwachsen werden        | 2013–2015 | 7:00–8:30   |
+| VI   | Nicht alles war einfach | 2016–2017 | 8:30–9:15   |
+| VII  | Dazwischen              | 2017–2022 | 9:15–12:00  |
+| VIII | Endlich                 | 2023      | 12:00–13:15 |
+| IX   | Ja                      | 2024      | 13:15–14:15 |
+| X    | Weiter                  | 2025–2026 | 14:15–15:15 |
+| –    | Finale (ohne Karte)     |           | 15:15–16:40 |
+| –    | Schluss und Abspann     |           | 16:40–17:00 |
 
 Das geklaute Bier bleibt, wie gewünscht, im Film und nicht im Titel. Es ist der Running Gag,
 der den Film eröffnet und ganz am Ende noch einmal auftaucht.
@@ -46,12 +74,13 @@ Wenn man eure Fakten nebeneinanderlegt, zeigt sich ein Muster, das man nicht erf
 
 ```
 2009   zehn Minuten nach der Mathe-Schule (heimlich)
+2011   aufgeflogen, über ein Armband (die Ermittlungen)
 2011   ganze Nachmittage bei ihrer Familie (offiziell)
 2014   ein gemeinsamer Alltag (ein Zimmer)
 2017   wieder nur Wochenenden (Innsbruck – Zürich, sechs Jahre)
 2020   drei Monate am Stück (ein Geschenk mitten in einem seltsamen Jahr)
 2023   ein gemeinsames Zuhause, für immer
-2026   zehn Minuten Film, und diesmal muss niemand gehen
+2026   siebzehn Minuten Film, eine für jedes Jahr, und diesmal muss niemand gehen
 ```
 
 Das ist der Spannungsbogen. Die Chronologie ist das Gerüst, aber der Film erzählt eigentlich:
@@ -70,41 +99,54 @@ und kehrt im Finale zurück.
   Schluss, damit sie unter Tränen lachen kann.
 - **Ehrlichkeit statt Hochglanz.** 2016 wird ausgesprochen, nicht ausgeleuchtet.
 
-### Drei visuelle Leitmotive
+### Vier visuelle Leitmotive
 
-1. **Der Blick neben die Kamera.** Bis 8:45 schaust du immer knapp an der Linse vorbei, wie
+1. **Der Blick neben die Kamera.** Bis 15:15 schaust du immer knapp an der Linse vorbei, wie
    in jeder echten Doku. Im Finale schaust du zum ersten Mal direkt hinein. Sie wird
    spüren, dass jetzt etwas anders ist, bevor du ein Wort sagst.
-2. **Der Timer „10:00“.** Erscheint einmal klein bei den Treffen nach der Mathe-Schule und
-   kehrt ganz am Ende zurück.
-3. **Der Interviewstuhl.** Dein Platz. Einmal sitzt der Kater darauf. Im Finale zeigt ein
+2. **Der Timer.** Zählt bei den Treffen nach der Mathe-Schule von „10:00“ herunter. Im
+   Finale kehrt er zurück und zählt die echte Laufzeit hoch, bis „17:00“.
+3. **Die True-Crime-Karten.** Die heimliche Zeit wird wie ein Kriminalfall erzählt:
+   „Der Verbleib des Biers ist bis heute ungeklärt.“ · „Beweisstück A“ · „Der Fall gilt
+   seit November 2011 als aufgeklärt.“ · am Ende noch einmal das Bier. **Höchstens vier
+   solcher Karten im ganzen Film**, sonst nutzt sich der Gag ab.
+4. **Der Interviewstuhl.** Dein Platz. Einmal sitzt der Kater darauf. Im Finale zeigt ein
    weiter Schnitt: Neben der Kamera stand die ganze Zeit niemand.
 
 ### Emotionale Dramaturgie
 
 Lacher und Rührung wechseln sich ab, aber das Verhältnis kippt: Die erste Hälfte ist
 überwiegend lustig, die zweite überwiegend berührend. Die grossen Lacher liegen bei
-0:50 (Bier), 1:20 (Löffel), 3:15 (Tee) und 7:05 (Kater). Die Rührung baut sich in
-drei Stufen auf: 2:30 (zehn Minuten), 6:45 (endlich zusammen) und 7:40 (Verlobung).
-Danach kommt im Finale nur noch Stille, und ganz am Schluss noch ein Lacher.
+1:00 (Bier), 1:40 (Löffel), 4:20 (erster Stock), 5:15 (Pandora), 6:40 (Metzingen),
+7:30 (Tee) und 12:35 (Kater). Die Rührung baut sich in drei Stufen auf: 3:00 (zehn
+Minuten), 12:10 (endlich zusammen) und 13:30 (Verlobung). Danach kommt im Finale nur
+noch Stille, und ganz am Schluss noch ein Lacher.
 
-| Akt                  | Zeit       | Was Annalina fühlen soll                               |
-| -------------------- | ---------- | ------------------------------------------------------ |
-| Kalte Eröffnung      | 0:00–0:40  | „Was ist das? Moment … ist das ER?“ Neugier, Lachen    |
-| I. Wie alles anfing  | 0:40–3:00  | Lachen (Bier, Löffel), dann erste Rührung (10 Minuten) |
-| II. Erwachsen werden | 3:00–4:10  | Leichtigkeit, Nostalgie, Wiedererkennen                |
-| III. Die Distanz     | 4:10–6:40  | Ehrlichkeit, Sehnsucht, Stolz, Zuhause 2020            |
-| IV. Endlich          | 6:40–8:45  | Erleichterung, Lachen (Kater), Höhepunkt Verlobung     |
-| Finale               | 8:45–10:15 | Stille, Liebeserklärung, letzter Satz, Lachen          |
+**Das Risiko bei 17 Minuten** ist die Mitte: Kapitel VII (Fernbeziehung) ist mit 2:45 das
+längste und das ruhigste. Dort sitzen deshalb zwei Clip-Slots (CS-B, CS-C), und wir kürzen
+es zuerst, falls der Rohschnitt zäh wird.
+
+| Akt                       | Zeit        | Was Annalina fühlen soll                                        |
+| ------------------------- | ----------- | --------------------------------------------------------------- |
+| Kalte Eröffnung           | 0:00–0:45   | „Was ist das? Moment … ist das ER?“ Neugier, Lachen             |
+| Akt 1: Die heimliche Zeit | 0:45–5:45   | Viel Lachen (Bier, Löffel, Fastnacht, Pandora), erste Rührung   |
+| Akt 2: Erwachsen werden   | 5:45–9:15   | Leichtigkeit, Nostalgie, dann Ehrlichkeit (2016)                |
+| Akt 3: Die Distanz        | 9:15–12:00  | Sehnsucht, Stolz, Zuhause 2020                                  |
+| Akt 4: Endlich            | 12:00–15:15 | Erleichterung, Lachen (Kater), Höhepunkt Verlobung, Reisefreude |
+| Finale                    | 15:15–17:00 | Stille, Liebeserklärung, letzter Satz, Lachen                   |
 
 ---
 
-## 2. Drehbuch – Fassung 1
+## 2. Drehbuch – Fassung 2
 
-**Format:** 16:9 · 4K · 25p · ca. 10:15 inkl. Schlusskarte
+**Format:** 16:9 · 4K · 25p · **17:00** inkl. Schlusskarte und Abspann
 **Kennzeichnung:** `[ON CAMERA]` `[VOICE-OVER]` `[ARCHIVMATERIAL]` `[MUSIK]` `[PAUSE]`
 `[COMEDY CUT]` `[TEXTEINBLENDUNG]` · Material-IDs (M.., N.., CS-..) siehe
 `02_PRODUKTION.md`, Abschnitt 6.
+
+**Kapitelkarten:** Jedes Kapitel beginnt mit einer Karte (Schwarz, römische Ziffer +
+Titel, 2 Sekunden, gleiche Serifenschrift wie der Titel). Bei Kapitel I, II und V–X ist
+sie im Text nicht extra ausgeschrieben.
 
 **Wichtigste Regieanweisung für alle ON-CAMERA-Teile:** Lern das nicht auswendig. Lies einen
 Absatz, leg das Blatt weg und erzähl ihn in deinen Worten. Die Sätze hier sind so
@@ -147,7 +189,7 @@ Musik klingt aus.
 
 ---
 
-### SZENE 1 – „LÄUFT DIE SCHON?“ (0:20–0:40)
+### SZENE 1 – „LÄUFT DIE SCHON?“ (0:20–0:45)
 
 `[HARTER SCHNITT]` Musik ist weg. Plötzlich ein **etwas zu weiter Bildausschnitt**: Man
 sieht den Stuhl, den Rand eines Lichtstativs, vielleicht ein Kabel am Boden. „Hinter den
@@ -191,7 +233,7 @@ Doku“.
 
 ---
 
-### KAPITEL 1 – DAS BIER (0:40–1:50)
+### KAPITEL I – DAS BIER (0:45–2:15)
 
 `[ARCHIVMATERIAL]` **N08**: Eine einsame Mülltonne in der Dämmerung, langsamer Push-in,
 wie die Rekonstruktion in einer True-Crime-Doku. Darunter tiefer Drone-Ton.
@@ -284,7 +326,7 @@ zurück in die Schublade. Kein Ton ausser dem Klacken der Schublade.
 
 ---
 
-### KAPITEL 2 – ZEHN MINUTEN (1:50–3:00)
+### KAPITEL II – ZEHN MINUTEN (2:15–3:30)
 
 `[MUSIK]` **Thema A** kehrt zurück, diesmal wärmer, mit leiser zweiter Stimme.
 `[SOUNDDESIGN]` Ganz leiser Regen und Wind unter dem Voice-over.
@@ -333,22 +375,143 @@ Annalina den Titel.
 >
 > Ich glaub, da hätte ich schon merken können, dass das was Ernstes ist.
 
-`[SCHWARZBLENDE]` kurz, eine halbe Sekunde.
+---
+
+### KAPITEL III – DIE ERMITTLUNGEN (3:30–5:45) · _neu in Fassung 2_
+
+> **Regie:** Dieses Kapitel ist als Mini-True-Crime erzählt: Zwei Jugendliche, ein
+> Geheimnis, und die Frage, wann es auffliegt. Musik wie in einer Krimi-Doku (tiefe
+> Streicher, ein tickender Puls), aber nur leise. Du bleibst der todernste Zeitzeuge.
+
+`[SCHWARZ]` Kapitelkarte:
+
+> **III · Die Ermittlungen**
+
+`[MUSIK]` **Thema E („Ermittlung“)**: tiefer Puls, gezupfte Kontrabass-Töne, viel Raum.
+
+`[ON CAMERA]`
+
+> Man muss sich die Lage damals so vorstellen:
+> Annalinas Eltern wussten nichts von uns.
+>
+> `[PAUSE]`
+>
+> Gar nichts.
+
+`[TEXTEINBLENDUNG]`
+
+> **Fastnacht 2011**
+
+`[ARCHIVMATERIAL]` Fastnacht-Fotos 2011 (M31): Kostüme, die Wohnung bei Stas, alles, was
+es gibt. Langsame Zooms, ein Hauch Filmkorn.
+
+`[VOICE-OVER]`
+
+> Fastnacht 2011. Wir waren bei Stas. Ananta war auch da.
+
+`[TEXTEINBLENDUNG]` Bauchbinden über den Fotos, im selben Stil wie deine und Lilus:
+
+> **Stas** · Gastgeber
+>
+> **Ananta** · Anwesend
+
+`[ON CAMERA]` _(sachlich, als würde er einen Polizeibericht vorlesen)_
+
+> Und irgendwann sind wir dann …
+>
+> `[PAUSE]`
+>
+> … aus dem ersten Stock gesprungen.
+>
+> `[PAUSE]` _(zwei Sekunden, keine Miene)_
+>
+> Erster Stock.
+
+`[COMEDY CUT]` **N11**, „nachgestellte Szene“: Ein offenes Fenster im ersten Stock bei
+Nacht, von unten gefilmt, ein Vorhang weht. Mehr nicht. Oben links, im Stil von
+True-Crime-Rekonstruktionen:
+
+`[TEXTEINBLENDUNG]`
+
+> NACHGESTELLTE SZENE
+
+`[ON CAMERA]`
+
+> `[DIE GESCHICHTE IN DEINEN WORTEN, 2–4 SÄTZE: WER IST GESPRUNGEN, WARUM, WIE GING'S AUS.]`
+
+> ⚠ prüfen: Ich kenne bisher nur „Fastnacht 2011, bei Stas, mit Ananta, aus dem ersten
+> Stock gesprungen, ihre Eltern wussten noch nichts“. Ob der Sprung etwas mit dem
+> Verstecken zu tun hatte, weiss ich nicht. Deshalb steht „Annalinas Eltern wussten
+> nichts“ bewusst _vor_ der Szene und nicht als Begründung. Erzähl mir die Geschichte,
+> dann schreibe ich die Pointe genau darauf.
+
+`[ZEUGENAUSSAGE – OPTIONAL, SEHR EMPFOHLEN]` **Z1/Z2**: Stas und/oder Ananta erzählen in
+einem kurzen Handyvideo (20–30 Sekunden, ruhiger Hintergrund, Blick neben die Kamera)
+ihre Version der Nacht. Bauchbinde wie oben. Nichts wirkt mehr nach echter Doku als ein
+zweiter Zeuge, und Annalina rechnet garantiert nicht damit.
+
+`[SCHWARZBLENDE]` kurz.
+
+`[TEXTEINBLENDUNG]`
+
+> **2011**
+
+`[ON CAMERA]`
+
+> Ich hab Annalina dann ein Armband geschenkt. Von Pandora.
+>
+> `[PAUSE]`
+>
+> Eine schöne Geste. Eigentlich auch eine sehr … diskrete Geste.
+>
+> `[PAUSE]`
+>
+> Dachte ich.
+
+`[MUSIK]` Der Krimi-Puls wird lauter.
+
+`[ON CAMERA]` _(langsam, jedes Wort einzeln)_
+
+> Und dann hat ihre Mama es rausgefunden.
+>
+> `[PAUSE]`
+>
+> Über die Frau von Pandora.
+
+`[COMEDY CUT]` Sound-Hit. **N12**: Das Armband auf schwarzem Samt, Kantenlicht, langsame
+Drehung, exakt im Stil des Löffels aus Kapitel I.
+
+`[TEXTEINBLENDUNG]`
+
+> Beweisstück A.
+
+`[ON CAMERA]`
+
+> `[OPTIONAL: WIE GENAU DIE MUTTER ES ERFAHREN HAT, EIN SATZ, NUR WENN ES STIMMT.]`
+>
+> Zwei Jahre Geheimhaltung.
+>
+> `[PAUSE]`
+>
+> Und dann: ein Armband.
+
+> ⚠ prüfen: Zeitpunkt des Armbands (2011?) und dass genau das zum Treffen im November
+> geführt hat. Falls Annalina das Armband noch hat: unbedingt für N12 ausleihen, ohne
+> dass sie's merkt.
+
+`[SCHWARZ]` Musik bricht ab.
+
+`[TEXTEINBLENDUNG]` Wieder im Schreibmaschinen-Stil der Bier-Karte, mit demselben
+Sound-Hit:
+
+> Der Fall gilt seit November 2011 als aufgeklärt.
 
 `[TEXTEINBLENDUNG]`
 
 > **November 2011**
 
-`[ON CAMERA]` _(wieder trocken)_
+`[ON CAMERA]` _(versöhnlich)_
 
-> Und dann hat ihre Mama es irgendwann doch erfahren.
->
-> Auf … Umwegen.
->
-> `[PAUSE]` _(diplomatisch)_
->
-> Wir lassen das mal so stehen.
->
 > Und dann gab's das offizielle Treffen. Im Stadtgarten in Konstanz.
 >
 > Mit Lilu.
@@ -358,6 +521,14 @@ Annalina den Titel.
 `[TEXTEINBLENDUNG]` Bauchbinde, exakt im gleichen Stil wie deine:
 
 > **Lilu** · Anwesend
+
+---
+
+### KAPITEL IV – OFFIZIELL (5:45–7:00) · _neu aufgeteilt in Fassung 2_
+
+`[SCHWARZ]` Kapitelkarte:
+
+> **IV · Offiziell**
 
 `[MUSIK]` **Thema C („Leicht“)** setzt ein: verspielt, Pizzicato oder akustische Gitarre.
 
@@ -382,9 +553,37 @@ Annalina den Titel.
 >
 > Gelegentlich.
 
+`[TEXTEINBLENDUNG]`
+
+> **[JAHR]** · Metzingen
+
+`[ARCHIVMATERIAL]` Metzingen-Fotos (M33): Einkaufstüten, Outlet, ihr beide.
+`[MUSIK]` Thema C, beschwingt.
+
+`[ON CAMERA]` _(unschuldig)_
+
+> Wir waren dann auch mal in Metzingen. Shoppen.
+>
+> `[PAUSE]` _(zwei Sekunden, blickt kurz zur imaginären Person neben der Kamera)_
+>
+> Hauptsächlich shoppen.
+
+`[COMEDY CUT]` Musik bricht ab. Schwarz. Eine Sekunde Stille. Harter Schnitt ins nächste
+Kapitel.
+
+> **Regie:** „Hauptsächlich.“ ist die Schwester von „Weitgehend.“ aus Kapitel I und
+> funktioniert genauso: nichts behaupten, alles andeuten. So bleibt die Szene auch dann
+> harmlos, falls irgendwann jemand anderes den Film sieht.
+>
+> **Variante, falls es Annalina war:** Vorher einbauen: _„Ich hab ja vorhin erzählt, dass
+> Annalina mir 2009 mein Bier geklaut hat. [Pause] Das war, wie sich später herausstellte,
+> kein Einzelfall.“_ Dann „Wir waren dann auch mal in Metzingen …“.
+>
+> ⚠ prüfen: Jahr, wer was „mitgenommen“ hat, und ob ihr das wirklich im Film haben wollt.
+
 ---
 
-### KAPITEL 3 – ERWACHSEN WERDEN (3:00–4:10)
+### KAPITEL V – ERWACHSEN WERDEN (7:00–8:30)
 
 `[TEXTEINBLENDUNG]`
 
@@ -468,7 +667,7 @@ Kisten.
 
 ---
 
-### KAPITEL 4 – NICHT ALLES WAR EINFACH (4:10–4:50)
+### KAPITEL VI – NICHT ALLES WAR EINFACH (8:30–9:15)
 
 `[MUSIK]` blendet komplett aus.
 
@@ -532,7 +731,7 @@ Langsam sprechen.)_
 
 ---
 
-### KAPITEL 5 – DAZWISCHEN (4:50–6:40)
+### KAPITEL VII – DAZWISCHEN (9:15–12:00)
 
 `[MONTAGE – PENDELN]` Im Rhythmus von Thema B geschnitten, 15–20 Sekunden: Tickets,
 Screenshots, Abfahrtstafeln, Fenster, Gepäck, Autobahn, Umarmungen, Abschiede (M14).
@@ -656,7 +855,7 @@ Annalina zum ersten Mal den Ort, an dem sie gerade sitzt.
 
 ---
 
-### KAPITEL 6 – ENDLICH (6:40–7:30)
+### KAPITEL VIII – ENDLICH (12:00–13:15)
 
 `[MUSIK]` blendet aus.
 
@@ -729,7 +928,7 @@ Schnitte. Kein Voice-over. Einfach schauen lassen.
 
 ---
 
-### KAPITEL 7 – JA (7:30–8:10)
+### KAPITEL IX – JA (13:15–14:15)
 
 `[TEXTEINBLENDUNG]`
 
@@ -768,7 +967,7 @@ stehen. Kein Text, kein Voice-over.
 
 ---
 
-### KAPITEL 8 – WEITER (8:10–8:45)
+### KAPITEL X – WEITER (14:15–15:15)
 
 `[MUSIK]` **Thema D**, freudig, mit Tempo.
 
@@ -785,16 +984,17 @@ stehen. Kein Text, kein Voice-over.
 > Irgendwann ist das Reisen einer der schönsten Teile von uns geworden.
 > Neue Orte. Zusammen.
 
-`[ARCHIVMATERIAL]` **„17 Jahre in 8 Sekunden“** (M27): Fotos von euch beiden aus jedem
+`[ARCHIVMATERIAL]` **„17 Jahre in 17 Sekunden“** (M27): Fotos von euch beiden aus jedem
 Jahr, 2009 bis 2026, so ausgerichtet, dass eure Augen immer an derselben Stelle sind.
-Jedes Bild nur eine halbe Sekunde, sanft ineinander überblendet. Ihr werdet sichtbar
+Jedes Bild knapp eine Sekunde, sanft ineinander überblendet, unten links läuft dezent die
+Jahreszahl mit. Ihr werdet sichtbar
 erwachsen. Die Sequenz landet auf dem neuesten Foto, und das bleibt kurz stehen.
 
 `[SCHWARZ]` Musik bricht ab.
 
 ---
 
-### FINALE (8:45–10:00) – Variante 1: „Zu Hause“
+### FINALE (15:15–16:40) – Variante 1: „Zu Hause“
 
 > **Regie:** Die anderen zwei Varianten stehen in `02_PRODUKTION.md`, Abschnitt 7.
 > Diese hier ist meine Empfehlung.
@@ -847,16 +1047,21 @@ Stuhl, die Kamera auf dem Stativ. Neben der Kamera steht niemand.
 > Weisst du … damals nach der Mathe-Schule hatten wir manchmal zehn Minuten.
 > Und dann mussten wir uns wieder verabschieden.
 
-`[TEXTEINBLENDUNG]` Rechts unten, so klein und schlicht wie in Kapitel 2, erscheint der
-Timer wieder. Er zeigt die echte Restlaufzeit und läuft auf 0:00 zu.
+`[TEXTEINBLENDUNG]` Rechts unten, so klein und schlicht wie in Kapitel II, erscheint der
+Timer wieder. Diesmal zählt er nicht herunter, sondern zeigt die echte Laufzeit des Films
+und läuft hoch: 16:20 … 16:21 …
 
 `[ON CAMERA]`
 
-> Dieser Film ist auch ungefähr zehn Minuten lang. _(kleines Lächeln)_
+> Für diesen Film hab ich mir siebzehn genommen. _(kleines Lächeln)_
 >
 > `[PAUSE]`
 >
-> Aber diesmal musst du danach nirgendwo hin.
+> Eine für jedes Jahr.
+>
+> `[PAUSE]`
+>
+> Und diesmal musst du danach nirgendwo hin.
 >
 > `[PAUSE]` _(zwei Sekunden, nicht wegschauen)_
 >
@@ -885,9 +1090,24 @@ ihr lacht.
 
 ---
 
-### NACH DEM ABSPANN (10:00–10:15)
+### SCHLUSS UND ABSPANN (16:40–17:00)
 
-`[TEXTEINBLENDUNG]` Wieder im True-Crime-Stil vom Anfang, mit demselben Sound-Hit:
+`[ABSPANN]` (optional, 10 Sekunden, ruhig nach oben laufend, Thema A klingt aus):
+
+> **Mitwirkende**
+> Annalina · Hauptrolle
+> [DEIN NAME] · Zeitzeuge
+> [NAME DES KATERS] · Mitbewohner, wollte sich nicht äussern
+> Lilu · Anwesend
+> Stas · Gastgeber, Fastnacht 2011
+> Ananta · Anwesend, Fastnacht 2011
+> Christian & Insa · Ferdi & Lari
+> Die Frau von Pandora · Informantin
+> Ein Bier · verschollen seit 2009
+
+`[SCHWARZ]` Danach, mit demselben Sound-Hit wie am Anfang:
+
+`[TEXTEINBLENDUNG]`
 
 > Der Verbleib des Biers ist weiterhin ungeklärt.
 
@@ -922,3 +1142,11 @@ Diese Angaben ändern Text, keine Struktur. Eine kurze Liste als Antwort reicht.
 11. **Steht beim Dreh wirklich niemand hinter der Kamera?** Davon hängt der
     „Da ist niemand“-Moment ab. Sonst nehme ich: _„Ich hab die ganze Zeit an der Kamera
     vorbeigeschaut. Jetzt nicht mehr.“_
+12. **Fastnacht 2011:** Wer ist aus dem ersten Stock gesprungen, warum, und wie ging's
+    aus? Gibt es Fotos (Kostüme)? Würden Stas oder Ananta eine kurze „Zeugenaussage“ per
+    Handy aufnehmen und dichthalten?
+13. **Pandora:** Wann war das, und wie kam's genau raus (kannte die Verkäuferin ihre Mama)?
+    Hat Annalina das Armband noch?
+14. **Metzingen:** Welches Jahr, wer hat was „mitgenommen“, und soll das wirklich rein?
+15. **Fotos aus dem Keller:** Abzüge vor dem Hochladen fotografieren, siehe
+    `02_PRODUKTION.md`, Abschnitt 8.
